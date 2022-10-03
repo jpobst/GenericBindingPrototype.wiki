@@ -29,6 +29,7 @@ Let's take an example: Square's `okhttp3` version `4.9.3` available in [Maven](h
 Add a new `<AndroidMavenLibrary>` which specifies the Java artifact we want to bind:
 
 ```xml
+<!-- Include format is {GroupId}:{ArtifactId} -->
 <ItemGroup>
   <AndroidMavenLibrary Include="com.squareup.okhttp3:okhttp" Version="4.9.3" />
 </ItemGroup>
