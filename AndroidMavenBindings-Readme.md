@@ -19,10 +19,10 @@ dotnet new androidlib
 Add the `Xamarin.AndroidMavenBindings.Preview` NuGet package to the library through VS or the command line:
 
 ```
-dotnet add package Xamarin.Kotlin.StdLib
+dotnet add package Xamarin.AndroidMavenBindings.Preview
 ```
 
-Let's take an example: Square's `okhttp3` version `4.9.3` available in [Maven](https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp/4.10.0).
+Let's take an example: Square's `okhttp3` version `4.9.3` available in [Maven](https://mvnrepository.com/artifact/com.squareup.okhttp3/okhttp/4.9.3).
 
 > Editor's note: we have an [official binding](https://www.nuget.org/packages/Square.OkHttp3) for this library, but for the sake of an example.
 
@@ -36,4 +36,20 @@ Add a new `<AndroidMavenLibrary>` which specifies the Java artifact we want to b
 
 > Note: By default, this pulls the library from Maven Central. There is also support for Google's Maven, custom Maven repositories, and local Java artifact files.  See [Advanced MavenDownloadTask Usage](AndroidMavenBindings-MavenDownloadTask-Advanced-Scenarios) for more details.
 
-If you compile the binding now, the library will be automatically downloaded from Maven as well as the associated `.pom` file.
+If you compile the binding now, the library will be automatically downloaded from Maven as well as the associated `.pom` file.  The `.pom` file details the dependencies needed by this library, and the following build errors will be generated:
+
+```
+Error XA0000: Dependency 'com.squareup.okio:okio' version '2.10.0' not satisfied.
+Error XA0000: Dependency 'org.jetbrains.kotlin:kotlin-stdlib' version '1.6.20' not satisfied.
+```
+
+These are both libraries that Microsoft provides official NuGet bindings for, so we can add those NuGet packages:
+
+```
+dotnet add package Xamarin.Kotlin.StdLib
+dotnet add package Square.OkIO
+```
+
+> Note: Not all dependencies will have official NuGet bindings. For other examples of ways to fulfill dependencies, see [Advanced MavenDependencyVerifierTask Scenarios](https://github.com/jpobst/GenericBindingPrototype/wiki/AndroidMavenBindings-MavenDependencyVerifierTask-Advanced-Scenarios).
+
+Now if you try to compile the library the dependencies will be detected as fulfilled, and the build continues.  If you get C# compile errors (like with this package) you are now back to the normal binding process. (ie: fixing with Metadata).
