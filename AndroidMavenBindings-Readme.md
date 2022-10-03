@@ -53,3 +53,9 @@ dotnet add package Square.OkIO
 > Note: Not all dependencies will have official NuGet bindings. For other examples of ways to fulfill dependencies, see [Advanced MavenDependencyVerifierTask Scenarios](https://github.com/jpobst/GenericBindingPrototype/wiki/AndroidMavenBindings-MavenDependencyVerifierTask-Advanced-Scenarios).
 
 Now if you try to compile the library the dependencies will be detected as fulfilled, and the build continues.  If you get C# compile errors (like with this package) you are now back to the normal binding process. (ie: fixing with Metadata).
+
+## Feedback
+
+If you give this a try, we'd love to hear your feedback!  Did it work?  Are there any additional scenarios that we should explore covering?
+
+Please use the `Discussions` tab on this GitHub repo for feedback, or the `Issues` tab for bugs.
