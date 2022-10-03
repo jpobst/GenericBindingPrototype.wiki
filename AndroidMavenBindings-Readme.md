@@ -35,7 +35,7 @@ Add a new `<AndroidMavenLibrary>` which specifies the Java artifact we want to b
 </ItemGroup>
 ```
 
-> Note: By default, this pulls the library from Maven Central. There is also support for Google's Maven, custom Maven repositories, and local Java artifact files.  See [Advanced MavenDownloadTask Usage](AndroidMavenBindings-MavenDownloadTask-Advanced-Scenarios) for more details.
+> Note: By default, this pulls the library from Maven Central. There is also support for Google's Maven, custom Maven repositories, and local Java artifact files.  See [Advanced MavenDownloadTask Usage](MavenDownloadTask-Advanced-Scenarios) for more details.
 
 If you compile the binding now, the library will be automatically downloaded from Maven as well as the associated `.pom` file.  The `.pom` file details the dependencies needed by this library, and the following build errors will be generated:
 
