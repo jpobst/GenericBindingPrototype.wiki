@@ -51,12 +51,12 @@ This can be done by adding additional `<AndroidMavenLibrary>` items to the proje
 </ItemGroup>
 ```
 
-If you only want to include the Java library but not produce C# bindings for it, you can mark it with `Bind='false'`:
+If you only want to include the Java library but not produce C# bindings for it, you can mark it with `Bind="false"`:
 
 ```xml
 <ItemGroup>
   <AndroidMavenLibrary Include="my.library:main-library" Version="1.0.0" />
-  <AndroidMavenLibrary Include="my.library:dependency-library" Version="1.0.0" Bind='false' />
+  <AndroidMavenLibrary Include="my.library:dependency-library" Version="1.0.0" Bind="false" />
 </ItemGroup>
 ```
 
