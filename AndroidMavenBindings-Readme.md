@@ -51,7 +51,7 @@ dotnet add package Xamarin.Kotlin.StdLib
 dotnet add package Square.OkIO
 ```
 
-> Note: Not all dependencies will have official NuGet bindings. For other examples of ways to fulfill dependencies, see [Advanced MavenDependencyVerifierTask Scenarios](https://github.com/jpobst/GenericBindingPrototype/wiki/AndroidMavenBindings-MavenDependencyVerifierTask-Advanced-Scenarios).
+> Note: Not all dependencies will have official NuGet bindings. For other examples of ways to fulfill dependencies, see [Advanced MavenDependencyVerifierTask Scenarios](MavenDependencyVerifierTask-Advanced-Scenarios).
 
 Now if you try to compile the library the dependencies will be detected as fulfilled, and the build continues.  If you get C# compile errors (like with this package) you are now back to the normal binding process. (ie: fixing with Metadata).
 
