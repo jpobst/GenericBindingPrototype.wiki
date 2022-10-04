@@ -21,6 +21,7 @@ By default, `<AndroidMavenLibrary>` pulls from Maven Central. Here are some exam
     Repository="https://repository.mulesoft.org/nexus/content/repositories/public" />
 </ItemGroup>
 ```
+Note there is currently no support for Maven repositories that require authentication. A workaround is to procure the `.jar`/`.aar` and `.pom` externally and add them to your project as local files. (See next section.)
 
 ## Local Files
 
