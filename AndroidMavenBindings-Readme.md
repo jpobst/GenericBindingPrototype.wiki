@@ -55,6 +55,10 @@ dotnet add package Square.OkIO
 
 Now if you try to compile the library the dependencies will be detected as fulfilled, and the build continues.  If you get C# compile errors (like with this package) you are now back to the normal binding process. (ie: fixing with Metadata).
 
+## Known Limitations
+
+- Fails with packages that use "parent POMs" like Guava or Okio.
+
 ## Feedback
 
 If you give this a try, we'd love to hear your feedback!  Did it work?  Are there any additional scenarios that we should explore covering?
