@@ -4,7 +4,7 @@ While Java and C# looks very similar, they are many small differences that come 
 
 These are differences that cause C# compiler errors if translated 1:1.
 
-- `abstract` classes in C# must re-declare all inherited `abstract` members
+- `abstract` classes in C# must re-declare all inherited `abstract` members (?)
 - `public` C# classes cannot inherit from `protected` classes
 - C# does not support generic covariant return types
 - C# does not support covariant return types for implementing interface members
