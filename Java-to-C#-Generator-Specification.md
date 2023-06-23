@@ -1,0 +1,24 @@
+While Java and C# looks very similar, they are many small differences that come up when trying to convert a Java API to a C# API.  These pages attempt to enumerate these differences and explore/document the choices we have made to resolve these differences.
+
+### Breaking Differences
+
+These are differences that cause C# compiler errors if translated 1:1.
+
+- `abstract` classes in C# must re-declare all inherited `abstract` members
+- `public` C# classes cannot inherit from `protected` classes
+- C# does not support generic covariant return types
+- C# does not support covariant return types for implementing interface members
+- C# does not allow a field and a method to share a name
+
+### Warning Differences
+
+These are differences that cause C# compiler warnings that we would like to avoid.
+
+
+### .NET-ification Differences
+
+There are many stylistic differences between Java code and C# code.  These translations are performed to make the converted API look more like a .NET API than Java.
+
+- Capitalization changes
+- Properties
+- Events
