@@ -22,5 +22,6 @@ These are differences that cause C# compiler warnings that we would like to avoi
 There are many stylistic differences between Java code and C# code.  These translations are performed to make the converted API look more like a .NET API than Java.
 
 - Capitalization changes
+- Interface naming
 - Properties
 - Events
