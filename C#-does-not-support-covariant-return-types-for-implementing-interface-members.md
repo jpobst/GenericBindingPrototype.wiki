@@ -17,7 +17,8 @@ public class Animal implements Clonable {
 In C#, this causes an error:
 
 ```
-CS0738 'Animal' does not implement interface member 'IClonable.Clone()'. 'Animal.Clone()' cannot implement 'IClonable.Clone()' because it does not have the matching return type of 'Object'.
+CS0738 'Animal' does not implement interface member 'IClonable.Clone()'. 'Animal.Clone()' cannot implement 
+'IClonable.Clone()' because it does not have the matching return type of 'Object'.
 ```
 
 ## Solution
