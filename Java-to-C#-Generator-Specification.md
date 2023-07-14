@@ -9,6 +9,7 @@ These are differences that cause C# compiler errors if translated 1:1.
 - C# does not support generic covariant return types
 - C# does not support covariant return types for implementing interface members
 - C# does not allow a field and a method to share a name
+- Capitalizing method names can cause them to match the containing type
 
 ### Warning Differences
 
