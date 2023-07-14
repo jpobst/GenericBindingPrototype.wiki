@@ -27,12 +27,12 @@ To fix this case, we inject an explicit interface bridge method that chains to t
 
 ```csharp
 public interface IClonable {
-  object Clone ();
+  Object Clone ();
 }
 
 public class Animal : IClonable {
   // Bridge method to support covariant return type of interface method declaration
-  object IClonable.Clone () => (object)this.Clone ();
+  Object IClonable.Clone () => (Object)this.Clone ();
 
   public Animal Clone () { ... }
 }
