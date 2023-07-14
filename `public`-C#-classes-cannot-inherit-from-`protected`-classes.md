@@ -1,0 +1,47 @@
+## Description
+
+Visibility in Java is less strict than C#.  For example, it is possible for a `public` class to inherit a `protected` class.
+
+**Example:**
+
+```java
+protected class BaseClass { 
+  public void foo () { ... }
+}
+
+public class MyClass extends BaseClass { ... }
+```
+
+In C#, this causes an error:
+
+```
+CS0060 Inconsistent accessibility: base class 'Foo.L' is less accessible than class 'Foo.S'
+```
+
+## Solution
+
+> This needs discussion to determine the best approach
+
+Currently `generator2` changes the visibility of the base class to `public`:
+
+```csharp
+public class BaseClass {
+  public void Foo () { ... }
+}
+
+public class MyClass : BaseClass { ... }
+```
+
+`generator` chose to remove the inheritance and copy the `public` members to the derived class:
+
+```csharp
+protected class BaseClass {
+  public void Foo () { ... }
+}
+
+public class MyClass : Object {
+  public void Foo () { ... }
+}
+```
+
+Neither approach is particularly great.
