@@ -1,5 +1,7 @@
 While Java and C# looks very similar, they are many small differences that come up when trying to convert a Java API to a C# API.  These pages attempt to enumerate these differences and explore/document the choices we have made to resolve these differences.
 
+> **Note:** This is in context of `generator2`. It does not necessarily match the decisions chosen for `generator`.
+
 ### Breaking Differences
 
 These are differences that cause C# compiler errors if translated 1:1.
