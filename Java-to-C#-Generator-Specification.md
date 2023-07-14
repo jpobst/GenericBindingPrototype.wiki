@@ -4,10 +4,10 @@ While Java and C# looks very similar, they are many small differences that come 
 
 These are differences that cause C# compiler errors if translated 1:1.
 
-- [`abstract` classes in C# must implement all interface members](../%60abstract%60-classes-in-C%23-must-implement-all-interface-members)
-- [`public` C# classes cannot inherit from `protected` classes](../%60public%60-C%23-classes-cannot-inherit-from-%60protected%60-classes)
+- [`abstract` classes in C# must implement all interface members](%60abstract%60-classes-in-C%23-must-implement-all-interface-members)
+- [`public` C# classes cannot inherit from `protected` classes](%60public%60-C%23-classes-cannot-inherit-from-%60protected%60-classes)
 - C# does not support generic covariant return types
-- [C# does not support covariant return types for implementing interface members](../C%23-does-not-support-covariant-return-types-for-implementing-interface-members)
+- [C# does not support covariant return types for implementing interface members](C%23-does-not-support-covariant-return-types-for-implementing-interface-members)
 - C# does not allow a field and a method to share a name
 - Capitalizing method names can cause them to match the containing type
 
