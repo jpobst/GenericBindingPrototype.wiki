@@ -32,6 +32,8 @@ public class BaseClass {
 public class MyClass : BaseClass { ... }
 ```
 
+Note: this will not work if the `protected` class is in a managed assembly. We could possibly do the opposite and make the `public` class `protected`.
+
 `generator` chose to remove the inheritance and copy the `public` members to the derived class:
 
 ```csharp
