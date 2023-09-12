@@ -48,4 +48,16 @@ public class MyClass : Object {
 
 This approach can be very complicated when dealing with generics.
 
+For example:
+
+```csharp
+protected class BaseClass<T> : IList<T> {
+  public T Foo () { ... }
+}
+
+public class MyClass : BaseClass<string> { }
+```
+
+Copying `public T Foo () { ... }` as-is won't work, the generics will have to be resolved and changed.
+
 Neither approach is particularly great.
