@@ -18,7 +18,7 @@ These are differences that cause C# compiler errors if translated 1:1.
 
 These are differences that cause C# compiler warnings that we would like to avoid.
 
-- `interface` hides identical method declaration from extended `interface`
+- `interface` hides identical method declaration from inherited `interface`
 - New `protected` member declared in `sealed` type
 
 ### .NET-ification Differences
