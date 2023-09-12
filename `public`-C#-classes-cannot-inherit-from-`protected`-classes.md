@@ -46,6 +46,6 @@ public class MyClass : Object {
 }
 ```
 
-This method can be very complicated when dealing with generics.
+This approach can be very complicated when dealing with generics.
 
 Neither approach is particularly great.
