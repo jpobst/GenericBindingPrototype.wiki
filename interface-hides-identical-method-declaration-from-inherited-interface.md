@@ -1,17 +1,6 @@
 ## Description
 
-Java interfaces often declare methods that are the same as a method inherited from an implemented interface.
-// Example:
-//   public interface ICloseable : IAutoCloseable 
-//   {
-// 	void close ();
-//   }
-//
-//   public interface IAutoCloseable 
-//   {
-// 	void close ();
-//   }
-
+Java interfaces sometimes declare methods that are the same as a method inherited from an implemented interface.
 
 **Example:**
 
