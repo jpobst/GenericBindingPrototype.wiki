@@ -20,6 +20,7 @@ These are differences that cause C# compiler warnings that we would like to avoi
 
 - `interface` hides identical method declaration from inherited `interface`
 - New `protected` member declared in `sealed` type
+- [`Static` members hide inherited members](Static-members-hide-inherited-members)
 
 ### .NET-ification Differences
 
