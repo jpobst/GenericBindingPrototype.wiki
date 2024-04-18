@@ -22,7 +22,7 @@ class Bar : Foo
 In C#, this causes a warning:
 
 ```
-CS0108 'Bar.Tag()' hides inherited member 'Foo.Tag()'. Use the new keyword if hiding was intended.
+CS0108 'Bar.Tag' hides inherited member 'Foo.Tag'. Use the new keyword if hiding was intended.
 ```
 
 ## Solution
