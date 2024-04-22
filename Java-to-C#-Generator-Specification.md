@@ -1,7 +1,11 @@
 While Java and C# looks very similar, they are many small differences that come up when trying to convert a Java API to a C# API.  These pages attempt to enumerate these differences and explore/document the choices we have made to resolve these differences.
 
 > [!NOTE]
-> This is in the context of `generator2`. It does not necessarily match the decisions chosen for `generator`.
+> This is in the context of `generator2`. It does not necessarily match the decisions chosen for `generator`. 
+> 
+> Our primary goal for `generator` was API/ABI stability (ie: binding new version(s) of a library would remain compatible with previous bindings).  While this is a laudable goal, the existence of rare or theoretical edge cases that could cause a break forced us to shift a lot of extra work onto all binding creators.  
+> 
+> For `generator2` we think we will prioritize generating a more complete working binding and the few users who care about backwards compatibility (mainly `Mono.Android`) will need to be vigilant about ensuring only compatible changes are made.
 
 ### Breaking Differences
 
