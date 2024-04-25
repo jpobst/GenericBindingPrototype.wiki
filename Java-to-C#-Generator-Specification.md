@@ -16,7 +16,7 @@ These are differences that cause C# compiler errors if translated 1:1.
 - [C# does not support generic covariant return types](C%23-does-not-support-generic-covariant-return-types)
 - [C# does not support covariant return types for implementing interface members](C%23-does-not-support-covariant-return-types-for-implementing-interface-members)
 - C# does not allow a field and a method to share a name
-- C# does not allow generic constructors
+- [C# does not allow generic constructors](C%23-does-not-allow-generic-constructors)
 - Capitalizing method names can cause them to match the containing type
 
 
